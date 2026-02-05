@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Listener</title>
+</head>
+<body>
+  <h1>Event Listener:</h1>
+  <h2>10 Buttons</h2>
+  <div id="messageDiv"></div>
+  <script>
+    const msgDiv = document.getElementById("messageDiv");
+
+    // 1 Show Alert
+    const btn1 = document.createElement("button");
+    btn1.innerText = "Show Alert";
+    btn1.addEventListener("click", function() {
+      alert("Hi! This is Alert Button");
+      msgDiv.innerHTML = "Alert button clicked";
+    });
+    document.body.appendChild(btn1);
+    document.body.appendChild(document.createElement("br"));
+
+    // 2 Add Numbers
+    const btn2 = document.createElement("button");
+    btn2.innerText = "Add Numbers 3 + 19";
+    btn2.addEventListener("click", function() {
+      const result = 3 + 19;
+      msgDiv.innerHTML = "3+19 = " + result;
+    });
+    document.body.appendChild(btn2);
+    document.body.appendChild(document.createElement("br"));
+
+    // 3 Greet User
+    const btn3 = document.createElement("button");
+    btn3.innerText = "Greet User";
+    btn3.addEventListener("click", function() {
+      msgDiv.innerHTML = "Hi, welcome to this page!";
+    });
+    document.body.appendChild(btn3);
+    document.body.appendChild(document.createElement("br"));
+
+    // 4 Multiply Numbers
+    const btn4 = document.createElement("button");
+    btn4.innerText = "Multiply Numbers 3*19";
+    btn4.addEventListener("click", function() {
+      const result = 3* 19;
+      msgDiv.innerHTML = "3*19 = " + result;
+    });
+    document.body.appendChild(btn4);
+    document.body.appendChild(document.createElement("br"));
+
+    // 5 Counter
+    let count = 0;
+    const btn5 = document.createElement("button");
+    btn5.innerText = "Counter: 0";
+    btn5.addEventListener("click", function() {
+      count++;
+      btn5.innerText = "Counter: " + count;
+      msgDiv.innerHTML = "Counter value: " + count;
+    });
+    document.body.appendChild(btn5);
+    document.body.appendChild(document.createElement("br"));
+
+    // 6 Show Current Date
+    const btn6 = document.createElement("button");
+    btn6.innerText = "Show Date";
+    btn6.addEventListener("click", function() {
+      const now = new Date().toLocaleString();
+      msgDiv.innerHTML = "Current Date & Time: " + now;
+    });
+    document.body.appendChild(btn6);
+    document.body.appendChild(document.createElement("br"));
+
+     // 7 Hide This Button
+    const btn7 = document.createElement("button");
+    btn7.innerText = "Hide Me";
+    btn7.addEventListener("click", function() {
+    btn7.style.display = "none"; 
+      msgDiv.innerHTML = "Button 7 hidden";
+    });
+    document.body.appendChild(btn7);
+    document.body.appendChild(document.createElement("br"));
+
+
+    // 8 Say Hi
+    const btn8 = document.createElement("button");
+    btn8.innerText = "Say Hi";
+    btn8.addEventListener("click", function() {
+      msgDiv.innerHTML = "Hi there!";
+    });
+    document.body.appendChild(btn8);
+    document.body.appendChild(document.createElement("br"));
+
+    // 9 Console Message
+    const btn9 = document.createElement("button");
+    btn9.innerText = "Print to Console";
+    btn9.addEventListener("click", function() {
+      console.log("Button 9 clicked!");
+      msgDiv.innerHTML = "Button 9 clicked, check console";
+    });
+    document.body.appendChild(btn9);
+    document.body.appendChild(document.createElement("br"));
+
+    // 10 Reload Page
+    const btn10 = document.createElement("button");
+    btn10.innerText = "Reload Page";
+    btn10.addEventListener("click", function() {
+      location.reload();
+    });
+    document.body.appendChild(btn10);
+  </script>
+</body>
+</html>
